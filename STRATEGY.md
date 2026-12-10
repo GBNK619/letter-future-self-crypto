@@ -34,3 +34,7 @@ to do.
 Short and plain, well under the 500-character gate, in plain sentences
 a real person could have written to someone they care about. No lists,
 no slogans, no advice aimed at nobody.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 275 characters, within the 1-500 gate.
